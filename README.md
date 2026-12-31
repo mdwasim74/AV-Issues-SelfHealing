@@ -94,3 +94,38 @@ The first working application milestone will be a simulated Cisco codec offline 
 ### Disclaimer
 
 This is an independent learning and engineering project. Initial device alerts and integrations are simulated. No production AV infrastructure or confidential enterprise information is used.
+
+## Development Progress
+
+### Milestone 1: FastAPI Incident Ingestion and SQLite Storage
+
+**Completed:**
+- Created a FastAPI application.
+- Implemented `GET /` and `GET /health` endpoints.
+- Implemented `POST /incidents` for incident ingestion.
+- Added Pydantic validation using the `IncidentCreate` model.
+- Generated unique incident IDs using Python UUID.
+- Created a SQLite database and incidents table.
+- Persisted incoming incident records with status `RECEIVED`.
+- Verified incident persistence using SQLite queries.
+
+### Current API Endpoints
+
+| Method | Endpoint | Purpose |
+|---|---|---|
+| GET | `/` | API welcome message |
+| GET | `/health` | Application health check |
+| POST | `/incidents` | Validate and store an incident |
+
+### Example Incident Reference
+
+`INC-2F69AD5C`
+
+This is synthetic test data used during development.
+
+### Current Development Status
+
+Incident ingestion and SQLite persistence have been implemented and tested. Incident retrieval, AI-assisted diagnosis, RAG, controlled remediation, and external integrations remain future development milestones.
+
+**Note:** Cisco Control Hub is currently represented by simulated incident input. No production Cisco integration or remediation actions are implemented.
+
